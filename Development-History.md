@@ -1,3 +1,19 @@
-Development began very slowly as I spent more time thinking and planning in order not to make a lot of the same mistakes I did for the first game.
-On top of that, I've been very busy with school, so I have mainly set this project aside.
-As it stands, not much progress has been made.
+Summer 2017
+-----------
+Mainly focused on avoiding the same mistakes I made in developing
+[Cheese Quest](https://github.com/EvanQuan/CheeseQuest), I spent most of my
+time planning and designing than anything else. The issue was that for any
+given solution I decided on for whatever problems I had, I was afraid there
+would be some other better way of solving it that I was not aware of (which
+was probably true). So I ended up just focusing on creating the GUI stuff
+which I knew how to do.
+
+Fall 2017
+---------
+Starting the final year of my BSc in Geophysics, I took a break.
+
+Winter 2017
+-----------
+
+Summer 2018
+-----------
