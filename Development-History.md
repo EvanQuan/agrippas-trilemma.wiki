@@ -5,7 +5,11 @@ Mainly focused on avoiding the same mistakes I made in developing
 time planning and designing than anything else. The issue was that for any
 given solution I decided on for whatever problems I had, I was afraid there
 would be some other better way of solving it that I was not aware of (which
-was probably true). So I ended up just focusing on creating the GUI stuff
+was probably true) and that I would be wasting my time doing it sub-optimally
+and having to revamping it again in the future. The main problems were parsing player input, managing game object interaction, and loading/saving games.
+
+I learned about serializing and deserializing Java objects which would solve
+the loading and saving problem, and focused on creating the GUI stuff
 which I knew how to do.
 
 Fall 2017
