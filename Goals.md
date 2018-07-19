@@ -24,24 +24,24 @@ state of the program, it would become a nightmare to do.
 With *Agrippa's Trilemma*, there were a list of features and balance changes
 I had wanted to implement:
 
-#### Day and night cycle
+### Day and night cycle
 This would change the description of outdoor areas (meaning there would have
 to be a mechanical distinction between indoor and outdoor locations).
 Depending on if there is a light source, the visual information available may
 be different.
 
-#### Combat
+### Combat
 This was something I went back and forth on, mainly due to a conflict of two
 possible ways this could be implemented.
 
-#### Inventory weight
+### Inventory weight
 While there was one inventory management puzzle in Cheese Quest, I wanted to
 expand upon it further by introducing a inventory weight limit. Having
 unlimited inventory space meant that the player could simply pick up
 everything they could without thinking and without consequence and would have
 no reason to drop anything.
 
-#### Expand player stats
+### Expand player stats
 *Cheese Quest* had two stats, health and hunger. I want to improve how those
 two were handled, and introduce a third stat, *corruption*.
 
